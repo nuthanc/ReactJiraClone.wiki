@@ -6,3 +6,6 @@ Welcome to the ReactJiraClone wiki!
   * IssueCreate
   * IssueEdit
   * IssueDelete
+* User
+* Comment
+* Project
