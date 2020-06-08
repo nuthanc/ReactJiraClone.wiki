@@ -6,7 +6,7 @@ Welcome to the ReactJiraClone wiki!
 * Comment
 * Project
 
-### Subcomponent within Component
+### Subcomponents within Component
 * List
 * Create
 * Edit
